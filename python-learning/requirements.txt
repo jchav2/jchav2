@@ -1,0 +1,7 @@
+# The actively maintained community fork of pygame.
+# Still imports as `import pygame`, so all pygame tutorials apply.
+# Do not install plain `pygame` alongside it - they conflict.
+pygame-ce>=2.5
+
+# Test runner. Used from project 02 onward.
+pytest>=8.0
